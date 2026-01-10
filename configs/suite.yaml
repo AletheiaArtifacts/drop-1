@@ -1,0 +1,29 @@
+suite:
+  name: QASMBench-small+medium
+  vendor_path: vendor/qasmbench
+  include_dirs:
+  - small
+  - medium
+  allowlist: []
+  denylist:
+  - vendor/qasmbench/medium/hhl_n14/hhl_n14.qasm
+run:
+  seeds:
+  - 0
+  - 1
+  - 2
+  - 3
+  - 4
+  - 5
+  - 6
+  - 7
+  - 8
+  - 9
+  - 10
+  - 11
+  - 12
+  - 13
+  - 14
+  - 15
+  repeats_per_seed: 1
+  output_dir: results/runs

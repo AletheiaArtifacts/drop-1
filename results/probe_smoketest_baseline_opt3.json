@@ -1,0 +1,38 @@
+{
+  "baseline": "qiskit_opt3_sabre_sabre",
+  "best": {
+    "cx_out": 38,
+    "depth_out": 58,
+    "layout": "sabre",
+    "routing": "sabre",
+    "seed": 0
+  },
+  "circuit": "vendor/qasmbench/medium/cat_state_n22/cat_state_n22.qasm",
+  "coupling_map_file": "/mnt/e/TRUTH DROP 01/truthbomb-drop01-qopt-skeleton/truthbomb-drop01-qopt/configs/topology/heavyhex_27.json",
+  "coupling_map_sha256": "35bf6192b711838d5d5db1dc9197bea181f6dae9cfd8d5a5f86389866dc55f56",
+  "elapsed_sec": 0.7538876533508301,
+  "input": {
+    "cx": 21,
+    "depth": 23
+  },
+  "layouts": [
+    "sabre"
+  ],
+  "opt_level": 3,
+  "qiskit_version": "2.2.3",
+  "routings": [
+    "sabre"
+  ],
+  "seeds": [
+    0,
+    1
+  ],
+  "skipped": 0,
+  "target_basis": [
+    "cx",
+    "rz",
+    "sx",
+    "x"
+  ],
+  "tested": 2
+}

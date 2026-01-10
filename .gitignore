@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.env
+
+# Outputs
+results/runs/*
+results/summary/*
+!results/runs/.keep
+!results/summary/.keep
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Vendor snapshots (optional)
+vendor/qasmbench/
+
+# Local backups
+*.bak_*

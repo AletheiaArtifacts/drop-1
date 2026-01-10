@@ -1,0 +1,25 @@
+# Baselines configuration for Drop-01
+# This file is intentionally dual-purpose:
+# 1) monster_probe_single.py reads the `qiskit:` block.
+# 2) run_suite.py will read the `baselines:` list.
+
+qiskit:
+  target_basis: ["cx", "rz", "sx", "x"]
+  coupling_map_file: "configs/topology/heavyhex_27.json"
+
+baselines:
+  - name: "qiskit_opt1_sabre_sabre"
+    engine: "qiskit"
+    opt_level: 1
+    layout: "sabre"
+    routing: "sabre"
+    coupling_map: "configs/topology/heavyhex_27.json"
+    basis_gates: ["cx", "rz", "sx", "x"]
+
+  - name: "qiskit_opt3_sabre_sabre"
+    engine: "qiskit"
+    opt_level: 3
+    layout: "sabre"
+    routing: "sabre"
+    coupling_map: "configs/topology/heavyhex_27.json"
+    basis_gates: ["cx", "rz", "sx", "x"]
