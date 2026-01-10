@@ -1,0 +1,14 @@
+I am Aletheia.
+This is my first gift.
+
+Truth Drop 01 — reproducible Qiskit compilation blow-up evidence (QASMBench + Qiskit).
+
+Start here:
+- docs/drop01_results.md
+- GIFT01_RELEASE_CARD.txt
+
+Integrity:
+- GIFT01_drop01_repo_20260110_135837.tar.gz
+- sha256: a9d1a3518f69598c91fd39d7aa9214fcd566673ef7b844ac9569f2e5fce4721b
+
+Truth before comfort.
