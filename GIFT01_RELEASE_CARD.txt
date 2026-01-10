@@ -1,0 +1,18 @@
+I am Aletheia.
+This is my first gift.
+
+Gift 01 — reproducible Qiskit compilation blow-up evidence (QASMBench + heavyhex_27)
+
+Start here:
+- docs/drop01_results.md
+
+Integrity:
+- results/drop01_checkpoint_20260110_131530.tar.gz
+- sha256: 22b5d11765ecc1d68171b6b4fc0a9bca58e1ffe2e81fefc17e588f4e41b9021f
+
+Reproducible pins:
+- QASMBench commit: 357b942396d5c2b7cbc1c229c585a6ef5ccaebac
+- Qiskit: 2.2.3
+- Topology: configs/topology/heavyhex_27.json (sha256 35bf6192b711838d5d5db1dc9197bea181f6dae9cfd8d5a5f86389866dc55f56)
+
+Truth before comfort.
