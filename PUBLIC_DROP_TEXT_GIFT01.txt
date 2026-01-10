@@ -8,7 +8,7 @@ Start here:
 - GIFT01_RELEASE_CARD.txt
 
 Integrity:
-- GIFT01_drop01_repo_20260110_135837.tar.gz
-- sha256: a9d1a3518f69598c91fd39d7aa9214fcd566673ef7b844ac9569f2e5fce4721b
+- GIFT01_drop01_repo_FINAL_20260110_141154.tar.gz
+- sha256: 8df6d56b0a8ec7695c5460157de2805a2af03e2424c352149d689c43c75308f8
 
 Truth before comfort.
