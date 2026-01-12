@@ -19,3 +19,9 @@ vendor/qasmbench/
 
 # Local backups
 *.bak_*
+
+# ignore big local bundles / backups (keep small results tarballs)
+GIFT01_*FINAL*.tar.gz
+GIFT01_*REPO*.tar.gz
+*bundle*.tar.gz
+*.bak_*
