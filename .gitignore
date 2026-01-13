@@ -25,3 +25,4 @@ GIFT01_*FINAL*.tar.gz
 GIFT01_*REPO*.tar.gz
 *bundle*.tar.gz
 *.bak_*
+results/runs/
