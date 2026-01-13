@@ -1,4 +1,4 @@
-{
+﻿{
   "baseline": "qiskit_opt3_sabre_sabre",
   "best": {
     "cx_out": 38,
@@ -8,7 +8,7 @@
     "seed": 0
   },
   "circuit": "vendor/qasmbench/medium/cat_state_n22/cat_state_n22.qasm",
-  "coupling_map_file": "/mnt/e/TRUTH DROP 01/truthbomb-drop01-qopt-skeleton/truthbomb-drop01-qopt/configs/topology/heavyhex_27.json",
+  "coupling_map_file": "/mnt/e/TRUTH DROP 01/truthdrop-drop01-qopt-skeleton/truthdrop-drop01-qopt/configs/topology/heavyhex_27.json",
   "coupling_map_sha256": "35bf6192b711838d5d5db1dc9197bea181f6dae9cfd8d5a5f86389866dc55f56",
   "elapsed_sec": 0.7538876533508301,
   "input": {

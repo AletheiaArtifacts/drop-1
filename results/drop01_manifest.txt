@@ -1,5 +1,5 @@
-DROP01_MANIFEST 2026-01-09T21:22:29+00:00
-repo_root: /home/helgi/TRUTH_DROP_01/TRUTH DROP 01/truthbomb-drop01-qopt-skeleton/truthbomb-drop01-qopt
+﻿DROP01_MANIFEST 2026-01-09T21:22:29+00:00
+repo_root: /home/helgi/TRUTH_DROP_01/TRUTH DROP 01/truthdrop-drop01-qopt-skeleton/truthdrop-drop01-qopt
 python: Python 3.10.12
 qiskit: 2.2.3
 topology: configs/topology/heavyhex_27.json
@@ -32,3 +32,4 @@ f32ef40ab2cc12dbba0038f2406e786bb03f151ecca7246e5059456b4e3931e1  results/probe_
 f8e1ec580936baa12b1aa0246277ccf8bcbbcae5ed7f4d7eb527d8695aa46118  results/probe_square_root_n18.json
 fd38df43ed396ef63a9d13b1669541fde37ae05977847f9c30e504a9fe1cc5d8  results/probe_qec9xz_n17.json
 fd9dd5ff775eccb704b1eba49531d04d627eb967c760ae97b0f55e44494a824c  results/probe_bv_n19.json
+
