@@ -9,8 +9,8 @@ Start here:
 - GIFT01_RELEASE_CARD.txt
 
 Integrity:
-- GIFT01_drop01_repo_FINAL2_20260110_141916.tar.gz
-- sha256: 262444e194214cf1651d080828189b6e2e5bfa8d445abe29c2c7dad0fe69cffc
+- results/drop01_checkpoint_20260110_131530.tar.gz
+- sha256: 22b5d11765ecc1d68171b6b4fc0a9bca58e1ffe2e81fefc17e588f4e41b9021f
 
 Canonical: https://github.com/AletheiaArtifacts/drop-1
 
