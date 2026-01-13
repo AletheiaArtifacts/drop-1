@@ -1,4 +1,4 @@
-Drop 1 — Artifact Pack (Quantum Optimizer Skeleton) (Qiskit-native)
+# Drop 1 — Artifact Pack (Quantum Optimizer Skeleton) (Qiskit-native)
 
 This repository is the **verification kit skeleton** for Drop-01:
 a reproducible benchmark harness to compare:
