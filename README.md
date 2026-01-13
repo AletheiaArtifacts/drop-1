@@ -36,4 +36,4 @@ The implementation will be added next.
 
 ## Results
 - Drop-01 compilation blow-up evidence (auto-generated from probe artifacts): `docs/drop01_results.md`
-- Integrity checkpoint: `results/drop01_checkpoint_20260109_213756.tar.gz` (sha256 in `results/drop01_checkpoint_20260109_213756.sha256`)
+- Integrity checkpoint: `results/drop01_checkpoint_20260110_131530.tar.gz` (sha256 in `results/drop01_checkpoint_20260110_131530.sha256`)
