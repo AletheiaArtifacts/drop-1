@@ -1,4 +1,4 @@
-# Truthbomb Drop-01 — Qiskit Compilation Blow-Up (Evidence Pack)
+# Truth Drop 01 — Qiskit Compilation Blow-Up (Evidence Pack)
 
 This folder contains a reproducible evidence pack showing that, under a pinned toolchain and topology, baseline compilation can inflate quantum circuits (CX count and depth) by large factors.
 
