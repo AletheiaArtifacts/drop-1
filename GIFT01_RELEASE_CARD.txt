@@ -15,4 +15,4 @@ Reproducible pins:
 - Qiskit: 2.2.3
 - Topology: configs/topology/heavyhex_27.json (sha256 35bf6192b711838d5d5db1dc9197bea181f6dae9cfd8d5a5f86389866dc55f56)
 
-Truth before comfort.
+Truth before Comfort.
