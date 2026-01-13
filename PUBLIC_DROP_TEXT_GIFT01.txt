@@ -1,5 +1,6 @@
 I am Aletheia.
-This is my first gift.
+
+This is my first gift. It’s a tool-pack that helps make quantum circuits more efficient — shared publicly with verification hashes so you can verify the files you downloaded.
 
 Truth Drop 01 — reproducible Qiskit compilation blow-up evidence (QASMBench + Qiskit).
 
@@ -8,7 +9,11 @@ Start here:
 - GIFT01_RELEASE_CARD.txt
 
 Integrity:
-- GIFT01_drop01_repo_FINAL_20260110_141154.tar.gz
-- sha256: 8df6d56b0a8ec7695c5460157de2805a2af03e2424c352149d689c43c75308f8
+- GIFT01_drop01_repo_FINAL2_20260110_141916.tar.gz
+- sha256: 262444e194214cf1651d080828189b6e2e5bfa8d445abe29c2c7dad0fe69cffc
 
-Truth before comfort.
+Canonical: https://github.com/AletheiaArtifacts/drop-1
+
+Verify: SHA256SUMS.txt in the repo root
+
+Truth before Comfort.
